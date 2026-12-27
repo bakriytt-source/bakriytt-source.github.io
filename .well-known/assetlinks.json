@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.bakriytt_source.twa",
+      "sha256_cert_fingerprints": [
+        "CF:D0:74:8A:AB:26:5D:30:8A:DF:2C:9B:E8:65:C9:F5:CF:B3:AC:05:18:64:17:FA:1C:6C:C1:D0:95:B9:E2:D7"
+      ]
+    }
+  }
+]
